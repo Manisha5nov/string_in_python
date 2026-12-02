@@ -6,6 +6,5 @@ if a==b:
 else :
     print("not palindrom")
     
-    
 s="madam"
 print(s==s[::-1])
