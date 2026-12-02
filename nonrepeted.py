@@ -5,3 +5,4 @@ for i in s:
         break
     else:
         print('repeted :',i)
+        
