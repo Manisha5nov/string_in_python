@@ -7,3 +7,4 @@ for i in s:
     seen.add(i)
 else:
     print("nothing")
+    
